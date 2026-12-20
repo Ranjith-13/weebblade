@@ -4,6 +4,7 @@ SHA-256 of each `state.tar.gz` mirrored to GitLab, newest first. Written
 here so the digest lives somewhere the mirror does not: see pipeline/mirror.py.
 To check a copy by hand: download it and run `sha256sum state.tar.gz`.
 
+- 2026-12-20 `5016af150085a15bbe194c20dd86081d89239481f28da1f4ae1e9f1ab5ba8751` 113.2 MB
 - 2026-12-13 `24d34b3b91c5ad999cc71fee865a75ffab5deb5399c03d96c6a8b4b36c92a436` 109.3 MB
 - 2026-12-06 `9f7c4f1c541fd1b3c4959211a2ad602b8e98cf09d893242daecb5601961a0f76` 107.5 MB
 - 2026-11-29 `ca5811df466b1bed871dd45a79fda28115f3a7645b62f7e109ea0408c0f3c04a` 103.2 MB
